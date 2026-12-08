@@ -1,0 +1,142 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Untitled Document</title>
+<style>
+    @font-face {
+        font-family: Candara;
+        src: url("Candara.ttf");
+    } h1 {
+        text-align: center;
+        font-weight: normal;
+    } form {
+        width: 600px;
+        min-height: 600px;
+        padding: 24px;
+        background: pink;
+        margin: 36px auto;
+        border: 1px solid goldenrod;
+        box-shadow: 2px 3px 6px goldenrod;
+        border-radius: 18px;
+        font: 14pt/1.2em Candara;
+    } fieldset {
+        margin-top: 18px;
+    } #personal input, #submit {
+        width: 100%;
+        height: 24px;
+        margin-bottom: 12px;
+	} input[type="text"] {
+		width: 98%;
+		font: 12pt/1.4em Roboto;
+		background: lightblue;
+	} select {
+		width: 50%;
+		font: 12pt/1.4em Roboto;
+		padding: 2px 4px;
+		background: lightblue;
+	} textarea {
+		width: 98%;
+		background: lightblue;
+	} input[type="submit"] {
+		width: 100px;
+		height: 40px;
+		background: orange;
+		display: block;
+		margin: 0 auto;
+	}
+		
+nav {
+    text-align: center;
+    margin: 20px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: pink;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+nav a:hover {
+    background-color: lightblue;
+}
+</style>
+</head>
+
+<body>
+    <form action="https://formsubmit.co/stitchhufflepuff702@gmail.com" method="post">
+	
+	<input type="hidden" name="_subject" value="New Jewelry Order Inquiry" />
+		
+    <h1>Contact Us</h1>
+		
+	<input type="text" /><br/>
+	<label>First Name</label><br/>
+	<input type="text" /><br/>
+	<label>Last Name</label><br/>
+	<input type="text" /><br/>
+	<label>Email</label><br/><br/>
+		
+	<fieldset>
+		<legend>Jewelry Type</legend>
+	<input type="radio" name="jewlery"/><label>Earrings</label><br/>
+	<input type="radio" name="jewelry"/><label>Bracelet</label><br/>
+	<input type="radio" name="jewlery"/><label>Necklace</label><br/>
+	</fieldset>
+		<br/>
+		
+	<fieldset>
+		<legend>Metal Color</legend>
+	<input type="radio" name="metal"/><label>Silver</label><br/>
+	<input type="radio" name="metal"/><label>Gold</label><br/>
+	<input type="radio" name="metal"/><label>Rose Gold</label><br/>
+	</fieldset>
+		<br/>
+	
+	<fieldset>
+		<legend>For Earrings</legend>
+	<input type="radio" name="earring"/><label>Stud</label><br/>
+	<input type="radio" name="earring"/><label>Dangling</label><br/>
+	<input type="radio" name="earring"/><label>Hypoallergenic</label><br/>
+	<input type="radio" name="earring"/><label>I did not select earrings</label><br/>
+	</fieldset>
+		<br/>
+		
+	<fieldset>
+		<legend>Beads</legend>
+	<input type="checkbox"><label>Small Beads</label><br/>
+	<input type="checkbox"><label>Medium Beads</label><br/>
+	<input type="checkbox"><label>Large Beads</label><br/>
+	</fieldset>
+	<br/>
+	
+		
+	<label>What is your time frame?</label><br/>
+	<select>
+		<option>ASAP</option>
+		<option>This Week</option>
+		<option>This Month</option>
+		<option>This Year</option>
+		<option>Not Sure</option>
+	</select>
+	<br/><br/>
+		
+	<label>Comments</label><br/>
+	<textarea></textarea>
+	<br/><br/>
+		
+	<input type="submit" value="Submit" />
+    </form>
+	
+<nav>
+    <a href="index.html">Home</a>
+    <a href="artworks2.html">Artwork</a>
+    <a href="jewelry-grid.html">Jewelry Designs</a>
+    <a href="jewelryform.html">Contact</a>
+</nav>
+</body>
+</html>
